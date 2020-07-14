@@ -35,4 +35,13 @@ Setext-style 一级标题
 
 
 ### 图片
-![Alt text](https://mazhuang.org/favicon.ico "favicon")
+![Alt text](https://mazhuang.org/favicon.ico "favicon") 
+
+
+- 苹果
+- 葡萄
+- 榴莲
+
+1. 苹果
+2. 葡萄
+3. 榴莲
