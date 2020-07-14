@@ -31,4 +31,8 @@ Setext-style 一级标题
 引用式 [GitHub][2] 链接，带 title。
 
 [1]: https://mazhuang.org
-[2]: https://github.com/mzlogin "我的 GitHub 主页"
+[2]: https://github.com/mzlogin "我的 GitHub 主页"  
+
+
+### 图片
+![Alt text](https://mazhuang.org/favicon.ico "favicon")
